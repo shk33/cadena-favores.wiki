@@ -1,1 +1,2 @@
-Welcome to the cadena-favores wiki!
+Bienvenido a la dudas más comunes en el proyecto.
+
