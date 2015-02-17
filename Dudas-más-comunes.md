@@ -1,3 +1,13 @@
 Código rail
-# Manejar la base de datos desde terminal
-rails console --sandbox
+## Manejar la base de datos desde terminal
+> rails console --sandbox
+
+## Obtener datos por get
+Dado que se quiera obtener los datos mandados por el método get, con el parámetro ejemplo, con el dato almacenado "uno"
+> ?ejemplo=uno
+
+Colocar en el controlador:
+> @nombreDeVariable = params[:ejemplo]
+
+Colocar en vista:
+> <%= @nombreDeVariable %>
