@@ -1,5 +1,8 @@
-Código rail
+Código rails
 ## Manejar la base de datos desde terminal
+> rails console
+
+### Hacer cambios momentáneos 
 > rails console --sandbox
 
 ## Obtener datos por get
