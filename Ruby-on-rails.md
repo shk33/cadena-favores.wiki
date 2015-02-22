@@ -18,7 +18,7 @@ Colocar en vista:
 ##Rutas para renderizar una acción
 ###Index
 Para acceder al index de ServiceRequest, sería de esta manera:
->service_requests?parametros?loquesea
+>service_requests?parametros=loquesea
 
 ###Show
 Para acceder al show de ServiceRequest, sería de esta manera:
