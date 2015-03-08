@@ -1,0 +1,1 @@
+Al tratar de comparar un atributo tipo date en una prueba se tiene que poner al final del nombre del atributo ".to_s" para que se convierta a string y se pueda comparar correctamente.
